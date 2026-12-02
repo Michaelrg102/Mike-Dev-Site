@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
@@ -16,40 +16,89 @@
 <body>
 
     <header>
-        <div class="logo">
-            <a href="index.html">
-                <h1>Mike <samp>Dev</samp></h1>
-            </a>
-        </div>
-        <nav>
-            <ul>
-                <li>
-                    <a href="aboutme.html">Sobre Mim</a>
-                </li>
-                <li>
-                    <a href="projects.html">Projetos</a>
-                </li>
-                <li>
-                    <a href="https://www.instagram.com/michael.salguod/">Contato</a>
-                </li>
-            </ul>
+
+        <nav class="navegacao">
+            <h1>Mike <samp>Dev</samp></h1>
+
+            <div class="paginas">
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre-mim">Sobre Mim</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="https://www.instagram.com/michael.salguod/" target="_blank" rel="noopener noreferer">Contato</a></li>
+                </ul>
+
+            </div>
+
+
         </nav>
+
     </header>
 
     <main>
-        <section>
-            <h1>Mike Dev Site</h1>
-            <img src="assets/LOGO 2.png" alt="">
 
-            <div class="segundo-titulo">
-                <h3>Meu Primeiro Site</h3>
-                <p>Este é meu primeiro site, o mesmo será utilizado para futuras atualizações,
-                    podendo ser do próprio site ou sobre novos projetos.
-                    Espero que gostem!
-                </p>
-            </div>
+        <div id="main-container">
 
-        </section>
+            <section id="inicio">
+                <h2>Meu Primeiro Site</h2>
+
+                <div class="dividir-info">
+                    <img src="assets/LOGO 2.png" alt="" class="main-image">
+
+                    <p>Este é meu primeiro site, o mesmo será utilizado para futuras atualizações,
+                        podendo ser do próprio site ou sobre novos projetos.
+                        Espero que gostem!
+                    </p>
+                </div>
+            </section>
+
+        </div>
+
+        <div id="second-container">
+            <section id="sobre-mim">
+
+                <article>
+                    <h2>Quem é o Mike Dev ?</h2>
+                    <p>Olá, me chamo Michael mas pode me chamar de Mike Dev, sou apenas um jovem que gosta muito de
+                        carros,
+                        jogos e Michael Jackson (até demais) e que tenta conciliar o tempo entre: trabalho e os
+                        estudos.</p>
+                </article>
+
+                <article>
+                    <h2>Meus Cursos</h2>
+                    <p>Atualmente eu tenho um curso de Analista de Suporte Técnico que me capacita a trabalhar como:
+                        manutenção de aparelhos eletrônicos; técnico de redes e programador.</p>
+                    <p>E estou fazendo uma graduação em ADS (Análise e Desenvolvimento de Sistemas).</p>
+                </article>
+
+            </section>
+        </div>
+
+        <div id="third-container">
+
+            <section id="projetos">
+
+                <h2>Meus Projetos</h2>
+
+                <a href="https://github.com/Michaelrg102/Office_Organizer">
+                    <h3 class="title-project">Office Organizer</h3>
+                </a>
+                <p>O "OFFICE ORGANIZER" como o nome já diz, ele serve para organizar arquivos do pacote Office que estão
+                    na
+                    área de download do computador, criando pastas na área de documentos, com seus respectivos arquivos:
+                    Excel, PowerPoint e Word. <br>
+                    O projeto foi feito em Python com o objetivo de aprender a manipulação de arquivo entre pastas.</p>
+
+                <a href="https://github.com/Michaelrg102/Java-calculator">
+                    <h3 class="title-project">Java Calculator</h3>
+                </a>
+
+                <p>O "JAVA CALCULATOR" é o meu primeiro projeto feito em Java, o objetivo era aprender o básico de java
+                    como: Lógica, Sintáxe, Tipos Primitivos e Orientação a Objetos.</p>
+                <img src="assets/JAVA LOGO.webp" alt="" class="java">
+            </section>
+        </div>
     </main>
 
 
